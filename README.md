@@ -859,13 +859,11 @@ packaged `manifest.json` (synced by `scripts/package.sh`). Bump it there, add a
 `CHANGELOG.md` entry, then:
 
 ```sh
-./scripts/package.sh                       # -> dist/ValheimMCP-<version>.zip
-gh release create v<version> dist/ValheimMCP-<version>.zip --generate-notes
+./scripts/package.sh                       # -> dist/ValheimMCP-v<version>.zip
+gh release create v<version> dist/ValheimMCP-v<version>.zip --generate-notes
 ```
 
-Upload the same zip to [Thunderstore](https://thunderstore.io/c/valheim/). The
-GitHub Actions workflow (`.github/workflows/release.yml`) can publish the release
-for you on a `v*` tag if you `git add -f` the built zip onto the tagged commit.
+Upload the same zip to [Thunderstore](https://thunderstore.io/c/valheim/).
 
 ## Status / roadmap
 

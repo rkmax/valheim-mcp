@@ -83,7 +83,7 @@ namespace ValheimMCP
                     if (contactValues != null) contactValues[i] = float.NaN;
                     continue;
                 }
-                // WearNTear.UpdateSupport: support2 - horizontalLoss * num5 * support2
+                // As in WearNTear.UpdateSupport: the neighbour's support minus horizontal loss times distance times that support
                 var value = s - g.HorizontalLoss * c.Distance * s;
                 best = Max(best, value);
                 var v = float.NaN;
@@ -96,7 +96,7 @@ namespace ValheimMCP
                         best = Max(best, angled);
                         value = Max(value, angled);
                     }
-                    // WearNTear.UpdateSupport: s_tempSupportPointValues item, support2 - verticalLoss * num5 * support2
+                    // As in WearNTear.UpdateSupport: each support point's value minus vertical loss times distance times that value
                     v = s - g.VerticalLoss * c.Distance * s;
                 }
                 vertical.Add(v);
@@ -120,7 +120,7 @@ namespace ValheimMCP
                     bridgeM = m;
                 }
             }
-            return Min(best, g.MaxSupport); // WearNTear.UpdateSupport: Mathf.Min(num3, maxSupport)
+            return Min(best, g.MaxSupport); // Capped at the piece's own max support, as the game does
         }
 
         /// <summary>
