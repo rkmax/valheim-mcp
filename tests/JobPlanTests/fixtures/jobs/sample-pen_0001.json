@@ -1,0 +1,217 @@
+{
+ "format": "valheimmcp-job/1",
+ "name": "sample-pen_0001",
+ "blueprint": "sample-pen",
+ "site": {
+  "x": 680.0,
+  "z": -1369.0,
+  "y": 69.138,
+  "yaw": 0.0
+ },
+ "created": "2026-11-09T21:02:15Z",
+ "simulated": {
+  "calls": 2,
+  "reversals": 0,
+  "errors": 0,
+  "pickaxe": true,
+  "vertices": 165
+ },
+ "phases": [
+  {
+   "n": 0,
+   "title": "Level the ground and place the workbench",
+   "steps": [
+    {
+     "id": "p0-lower-1",
+     "kind": "level_area",
+     "args": {
+      "x1": 675.0,
+      "z1": -1376.0,
+      "x2": 681.0,
+      "z2": -1362.0,
+      "y": 69.14,
+      "mode": "lowerOnly"
+     }
+    },
+    {
+     "id": "p0-build",
+     "kind": "build_plan",
+     "plan": "sample-pen_0001_p0"
+    },
+    {
+     "id": "p0-raise-1",
+     "kind": "level_area",
+     "args": {
+      "x1": 677.0,
+      "z1": -1376.0,
+      "x2": 685.0,
+      "z2": -1362.0,
+      "y": 69.14,
+      "mode": "raiseOnly"
+     }
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "Columns, floor and stairs",
+   "owner_before": "Put 116 Corewood in a chest within 30 m of the site.",
+   "steps": [
+    {
+     "id": "p1-build",
+     "kind": "build_plan",
+     "plan": "sample-pen_0001_p1"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Back railings, walkways and chest",
+   "steps": [
+    {
+     "id": "p2-build",
+     "kind": "build_plan",
+     "plan": "sample-pen_0001_p2"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Iron fire and its roof",
+   "owner_before": "Buy 1 Iron Pit and put it in a chest within 30 m of the site.",
+   "steps": [
+    {
+     "id": "p3-build",
+     "kind": "build_plan",
+     "plan": "sample-pen_0001_p3"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Young pen and lower fire",
+   "steps": [
+    {
+     "id": "p4-build",
+     "kind": "build_plan",
+     "plan": "sample-pen_0001_p4"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "First breeders",
+   "owner_before": "Light the fire. Enter each pen from the open front, stand in the center facing back, drop an egg, then leave and confirm.",
+   "steps": [
+    {
+     "id": "p5-build",
+     "kind": "build_plan",
+     "plan": "sample-pen_0001_p5"
+    },
+    {
+     "id": "p5-signs",
+     "kind": "set_signs",
+     "signs": [
+      {
+       "x": 678.5,
+       "y": 82.638,
+       "z": -1366.705,
+       "text": "<color=#C8E89A>DROP HERE\n<size=60%>EGG"
+      },
+      {
+       "x": 681.5,
+       "y": 82.638,
+       "z": -1366.705,
+       "text": "<color=#C8E89A>DROP HERE\n<size=60%>EGG"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Open the slots",
+   "owner_before": "Confirm both adult animals are inside the pens.",
+   "steps": [
+    {
+     "id": "p6-remove",
+     "kind": "remove_pieces",
+     "pieces": [
+      {
+       "plan": "sample-pen_0001_p5",
+       "id": "wood_wall_half_1",
+       "prefab": "wood_wall_half",
+       "x": 678.5,
+       "y": 81.638,
+       "z": -1367.0,
+       "yaw": 0.0
+      },
+      {
+       "plan": "sample-pen_0001_p5",
+       "id": "wood_wall_half_2",
+       "prefab": "wood_wall_half",
+       "x": 681.5,
+       "y": 81.638,
+       "z": -1367.0,
+       "yaw": 0.0
+      },
+      {
+       "plan": "sample-pen_0001_p2",
+       "id": "wood_wall_half_3",
+       "prefab": "wood_wall_half",
+       "x": 678.5,
+       "y": 81.638,
+       "z": -1371.0,
+       "yaw": 0.0
+      },
+      {
+       "plan": "sample-pen_0001_p2",
+       "id": "wood_wall_half_4",
+       "prefab": "wood_wall_half",
+       "x": 681.5,
+       "y": 81.638,
+       "z": -1371.0,
+       "yaw": 0.0
+      },
+      {
+       "plan": "sample-pen_0001_p1",
+       "id": "wood_floor_1x1_6",
+       "prefab": "wood_floor_1x1",
+       "x": 678.5,
+       "y": 81.041,
+       "z": -1369.5,
+       "yaw": 0.0
+      },
+      {
+       "plan": "sample-pen_0001_p1",
+       "id": "wood_floor_1x1_7",
+       "prefab": "wood_floor_1x1",
+       "x": 678.5,
+       "y": 81.041,
+       "z": -1368.5,
+       "yaw": 0.0
+      },
+      {
+       "plan": "sample-pen_0001_p1",
+       "id": "wood_floor_1x1_18",
+       "prefab": "wood_floor_1x1",
+       "x": 681.5,
+       "y": 81.041,
+       "z": -1369.5,
+       "yaw": 0.0
+      },
+      {
+       "plan": "sample-pen_0001_p1",
+       "id": "wood_floor_1x1_19",
+       "prefab": "wood_floor_1x1",
+       "x": 681.5,
+       "y": 81.041,
+       "z": -1368.5,
+       "yaw": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

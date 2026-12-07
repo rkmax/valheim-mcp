@@ -1,0 +1,118 @@
+{
+ "name": "sample-pen_0001_p3",
+ "origin": {
+  "x": 680.0,
+  "y": 69.138,
+  "z": -1369.0
+ },
+ "pieces": [
+  {
+   "id": "fire_pit_iron_1",
+   "piece": "fire_pit_iron",
+   "x": 0.0,
+   "y": 12.0,
+   "z": -3.3,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_10",
+   "piece": "wood_wall_half",
+   "x": -2.0,
+   "y": 13.0,
+   "z": -4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_12",
+   "piece": "wood_wall_half",
+   "x": 0.0,
+   "y": 13.0,
+   "z": -4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_14",
+   "piece": "wood_wall_half",
+   "x": 2.0,
+   "y": 13.0,
+   "z": -4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_pole_log_4_29",
+   "piece": "wood_pole_log_4",
+   "x": -1.4,
+   "y": 12.0,
+   "z": -3.8,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_pole_log_4_28",
+   "piece": "wood_pole_log_4",
+   "x": -1.4,
+   "y": 12.0,
+   "z": -2.6,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_pole_log_4_31",
+   "piece": "wood_pole_log_4",
+   "x": 1.4,
+   "y": 12.0,
+   "z": -3.8,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_pole_log_4_30",
+   "piece": "wood_pole_log_4",
+   "x": 1.4,
+   "y": 12.0,
+   "z": -2.6,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_floor_9",
+   "piece": "wood_floor",
+   "x": -1.0,
+   "y": 15.87,
+   "z": -3.2,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_floor_10",
+   "piece": "wood_floor",
+   "x": 1.0,
+   "y": 15.87,
+   "z": -3.2,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_roof_1",
+   "piece": "wood_roof",
+   "x": -1.0,
+   "y": 16.102,
+   "z": -3.2,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_roof_2",
+   "piece": "wood_roof",
+   "x": 1.0,
+   "y": 16.102,
+   "z": -3.2,
+   "yaw": 0.0,
+   "noSnap": true
+  }
+ ]
+}

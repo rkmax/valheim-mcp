@@ -1,0 +1,84 @@
+{
+ "name": "sample-pen_0001_p5",
+ "origin": {
+  "x": 680.0,
+  "y": 69.138,
+  "z": -1369.0
+ },
+ "pieces": [
+  {
+   "id": "wood_wall_half_1",
+   "piece": "wood_wall_half",
+   "x": -1.5,
+   "y": 12.0,
+   "z": 2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_2",
+   "piece": "wood_wall_half",
+   "x": 1.5,
+   "y": 12.0,
+   "z": 2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_21",
+   "piece": "wood_wall_log_4x0.5",
+   "x": -1.0,
+   "y": 13.0,
+   "z": 2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_3",
+   "piece": "wood_wall_log",
+   "x": 2.0,
+   "y": 13.0,
+   "z": 2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "sign_1",
+   "piece": "sign",
+   "x": -1.5,
+   "y": 13.225,
+   "z": 2.295,
+   "yaw": 0.0,
+   "noSnap": true,
+   "text": "<color=#C8E89A>DROP HERE\n<size=60%>EGG"
+  },
+  {
+   "id": "sign_2",
+   "piece": "sign",
+   "x": 1.5,
+   "y": 13.225,
+   "z": 2.295,
+   "yaw": 0.0,
+   "noSnap": true,
+   "text": "<color=#C8E89A>DROP HERE\n<size=60%>EGG"
+  },
+  {
+   "id": "wood_wall_log_4x0.5_22",
+   "piece": "wood_wall_log_4x0.5",
+   "x": -1.0,
+   "y": 13.5,
+   "z": 2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4",
+   "piece": "wood_wall_log",
+   "x": 2.0,
+   "y": 13.5,
+   "z": 2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  }
+ ]
+}

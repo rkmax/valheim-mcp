@@ -1,0 +1,19 @@
+{
+ "name": "sample-pen_0001_p0",
+ "origin": {
+  "x": 680.0,
+  "y": 69.138,
+  "z": -1369.0
+ },
+ "pieces": [
+  {
+   "id": "piece_workbench_1",
+   "piece": "piece_workbench",
+   "x": 0.0,
+   "y": 0.025,
+   "z": -6.9,
+   "yaw": 0.0,
+   "noSnap": true
+  }
+ ]
+}

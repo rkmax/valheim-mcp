@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Unity-free tests of the C8 result-state table (src/ValheimMCP/ResultState.cs).
+         Run from the repo root: dotnet run -c Release (project tests/ResultStateTests) -->
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <LangVersion>9.0</LangVersion>
+        <Nullable>disable</Nullable>
+        <RootNamespace>ValheimMCP.Tests</RootNamespace>
+    </PropertyGroup>
+    <ItemGroup>
+        <Compile Include="../../src/ValheimMCP/ResultState.cs" Link="ResultState.cs" />
+    </ItemGroup>
+</Project>

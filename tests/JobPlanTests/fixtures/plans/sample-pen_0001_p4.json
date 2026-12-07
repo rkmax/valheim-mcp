@@ -1,0 +1,163 @@
+{
+ "name": "sample-pen_0001_p4",
+ "origin": {
+  "x": 680.0,
+  "y": 69.138,
+  "z": -1369.0
+ },
+ "pieces": [
+  {
+   "id": "fire_pit_1",
+   "piece": "fire_pit",
+   "x": -1.5,
+   "y": 0.0,
+   "z": -3.1,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "piece_chest_wood_2",
+   "piece": "piece_chest_wood",
+   "x": 1.6,
+   "y": 0.0,
+   "z": -3.4,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_12",
+   "piece": "woodwall",
+   "x": -3.0,
+   "y": 0.0,
+   "z": -3.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_gate_1",
+   "piece": "wood_gate",
+   "x": -3.0,
+   "y": 0.0,
+   "z": -1.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_7",
+   "piece": "woodwall",
+   "x": -3.0,
+   "y": 0.0,
+   "z": 1.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_8",
+   "piece": "woodwall",
+   "x": -3.0,
+   "y": 0.0,
+   "z": 3.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_13",
+   "piece": "woodwall",
+   "x": -2.0,
+   "y": 0.0,
+   "z": -4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_2",
+   "piece": "woodwall",
+   "x": -2.0,
+   "y": 0.0,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_1",
+   "piece": "woodwall",
+   "x": -2.0,
+   "y": 0.0,
+   "z": 4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_14",
+   "piece": "woodwall",
+   "x": 0.0,
+   "y": 0.0,
+   "z": -4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_4",
+   "piece": "woodwall",
+   "x": 0.0,
+   "y": 0.0,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_3",
+   "piece": "woodwall",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_6",
+   "piece": "woodwall",
+   "x": 2.0,
+   "y": 0.0,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_5",
+   "piece": "woodwall",
+   "x": 2.0,
+   "y": 0.0,
+   "z": 4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_9",
+   "piece": "woodwall",
+   "x": 3.0,
+   "y": 0.0,
+   "z": -1.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_10",
+   "piece": "woodwall",
+   "x": 3.0,
+   "y": 0.0,
+   "z": 1.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "woodwall_11",
+   "piece": "woodwall",
+   "x": 3.0,
+   "y": 0.0,
+   "z": 3.0,
+   "yaw": 90.0,
+   "noSnap": true
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net472</TargetFramework>
+        <LangVersion>9.0</LangVersion>
+        <AssemblyName>ValheimMCP</AssemblyName>
+        <RootNamespace>ValheimMCP</RootNamespace>
+
+        <!-- SINGLE SOURCE OF TRUTH for the mod's identity/version. These flow into
+             the assembly version, the generated PluginInfo class (consumed by
+             Plugin.cs / McpServer.cs), and Thunderstore/manifest.json (synced by
+             scripts/package.sh). To cut a release, bump <Version> here only. -->
+        <Version>1.0.0</Version>
+        <BepInExPluginGuid>com.valheimmcp.server</BepInExPluginGuid>
+        <BepInExPluginName>Valheim MCP Server</BepInExPluginName>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <PathMap>$(MSBuildProjectDirectory)=/_/ValheimMCP</PathMap>
+        <!-- Suppress modding-common warnings (unassigned fields set by Unity/reflection) -->
+        <NoWarn>$(NoWarn);CS0649;CS0169</NoWarn>
+
+        <ValheimDir Condition="'$(ValheimDir)' == '' and '$(OS)' == 'Windows_NT'">C:\Program Files (x86)\Steam\steamapps\common\Valheim</ValheimDir>
+        <ValheimDir Condition="'$(ValheimDir)' == ''">$(HOME)/.local/share/Steam/steamapps/common/Valheim</ValheimDir>
+        <BepInExDir>$(ValheimDir)/BepInEx</BepInExDir>
+
+        <OutputPath>$(BepInExDir)/plugins/ValheimMCP/</OutputPath>
+    </PropertyGroup>
+
+    <!-- tests/ holds its own project (the Unity-free planning tests). -->
+    <ItemGroup>
+        <Compile Remove="tests/**" />
+    </ItemGroup>
+
+    <!-- net472 reference assemblies so `dotnet build` works on Linux without a
+         .NET Framework targeting pack installed. -->
+    <ItemGroup>
+        <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3">
+            <PrivateAssets>all</PrivateAssets>
+        </PackageReference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Reference Include="BepInEx">
+            <HintPath>$(BepInExDir)/core/BepInEx.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="0Harmony">
+            <HintPath>$(BepInExDir)/core/0Harmony.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="assembly_valheim">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/assembly_valheim.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <!-- ZInput (place-click injection for the plant tool) -->
+        <Reference Include="assembly_utils">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/assembly_utils.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <!-- PlatformUserID (default argument of Minimap.AddPin for the pin tools) -->
+        <Reference Include="Splatform">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/Splatform.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="UnityEngine">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/UnityEngine.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/UnityEngine.CoreModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <!-- Localization (display names in get_containers) -->
+        <Reference Include="assembly_guiutils">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/assembly_guiutils.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <!-- Physics queries for the plant tool's pre-checks -->
+        <Reference Include="UnityEngine.PhysicsModule">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/UnityEngine.PhysicsModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <!-- On-screen agent status: a clone of MessageHud's TextMeshPro centre text -->
+        <Reference Include="Unity.TextMeshPro">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/Unity.TextMeshPro.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="UnityEngine.UI">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/UnityEngine.UI.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="UnityEngine.UIModule">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/UnityEngine.UIModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <!-- NavMesh queries for the safe-spot check -->
+        <Reference Include="UnityEngine.AIModule">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/UnityEngine.AIModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <!-- EncodeToPNG for render_view -->
+        <Reference Include="UnityEngine.ImageConversionModule">
+            <HintPath>$(ValheimDir)/Valheim_Data/Managed/UnityEngine.ImageConversionModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+    </ItemGroup>
+
+    <!-- Generate PluginInfo.cs from the MSBuild properties above so the GUID/name/
+         version exist in exactly one place. Hand-rolled (no BepInEx.PluginInfoProps
+         dependency) to match this project's dependency-free convention. Semicolons
+         are escaped as %3B so MSBuild doesn't treat them as item separators. -->
+    <Target Name="GeneratePluginInfo" BeforeTargets="CoreCompile"
+            Inputs="$(MSBuildProjectFullPath)"
+            Outputs="$(IntermediateOutputPath)PluginInfo.g.cs">
+        <PropertyGroup>
+            <PluginInfoContent>// &lt;auto-generated/&gt; Generated from ValheimMCP.csproj — do not edit.
+namespace ValheimMCP
+{
+    internal static class PluginInfo
+    {
+        public const string Guid = "$(BepInExPluginGuid)"%3B
+        public const string Name = "$(BepInExPluginName)"%3B
+        public const string Version = "$(Version)"%3B
+    }
+}
+</PluginInfoContent>
+        </PropertyGroup>
+        <WriteLinesToFile File="$(IntermediateOutputPath)PluginInfo.g.cs"
+                          Lines="$(PluginInfoContent)"
+                          Overwrite="true" WriteOnlyWhenDifferent="true" />
+        <ItemGroup>
+            <Compile Include="$(IntermediateOutputPath)PluginInfo.g.cs" />
+        </ItemGroup>
+    </Target>
+</Project>

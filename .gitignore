@@ -1,0 +1,7 @@
+bin/
+obj/
+*.user
+.idea/
+.vs/
+out/
+dist/

@@ -1,0 +1,280 @@
+{
+ "name": "sample-pen_0001_p2",
+ "origin": {
+  "x": 680.0,
+  "y": 69.138,
+  "z": -1369.0
+ },
+ "pieces": [
+  {
+   "id": "piece_chest_wood_1",
+   "piece": "piece_chest_wood",
+   "x": 2.0,
+   "y": 12.0,
+   "z": 5.5,
+   "yaw": 180.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_9",
+   "piece": "wood_wall_log_4x0.5",
+   "x": -3.0,
+   "y": 12.0,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_13",
+   "piece": "wood_wall_log_4x0.5",
+   "x": 0.0,
+   "y": 12.0,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_17",
+   "piece": "wood_wall_log_4x0.5",
+   "x": 3.0,
+   "y": 12.0,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_7",
+   "piece": "wood_wall_half",
+   "x": -3.0,
+   "y": 12.0,
+   "z": -3.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_5",
+   "piece": "wood_wall_half",
+   "x": -3.0,
+   "y": 12.0,
+   "z": 3.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_9",
+   "piece": "wood_wall_half",
+   "x": -2.0,
+   "y": 12.0,
+   "z": -4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_15",
+   "piece": "wood_wall_half",
+   "x": -2.0,
+   "y": 12.0,
+   "z": 4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_3",
+   "piece": "wood_wall_half",
+   "x": -1.5,
+   "y": 12.0,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_11",
+   "piece": "wood_wall_half",
+   "x": 0.0,
+   "y": 12.0,
+   "z": -4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_16",
+   "piece": "wood_wall_half",
+   "x": 0.0,
+   "y": 12.0,
+   "z": 6.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_4",
+   "piece": "wood_wall_half",
+   "x": 1.5,
+   "y": 12.0,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_13",
+   "piece": "wood_wall_half",
+   "x": 2.0,
+   "y": 12.0,
+   "z": -4.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_17",
+   "piece": "wood_wall_half",
+   "x": 2.0,
+   "y": 12.0,
+   "z": 6.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_8",
+   "piece": "wood_wall_half",
+   "x": 3.0,
+   "y": 12.0,
+   "z": -3.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_6",
+   "piece": "wood_wall_half",
+   "x": 3.0,
+   "y": 12.0,
+   "z": 3.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_half_18",
+   "piece": "wood_wall_half",
+   "x": 3.0,
+   "y": 12.0,
+   "z": 5.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_10",
+   "piece": "wood_wall_log_4x0.5",
+   "x": -3.0,
+   "y": 12.5,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_14",
+   "piece": "wood_wall_log_4x0.5",
+   "x": 0.0,
+   "y": 12.5,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_18",
+   "piece": "wood_wall_log_4x0.5",
+   "x": 3.0,
+   "y": 12.5,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_11",
+   "piece": "wood_wall_log_4x0.5",
+   "x": -3.0,
+   "y": 13.0,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_23",
+   "piece": "wood_wall_log_4x0.5",
+   "x": -1.0,
+   "y": 13.0,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_15",
+   "piece": "wood_wall_log_4x0.5",
+   "x": 0.0,
+   "y": 13.0,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_5",
+   "piece": "wood_wall_log",
+   "x": 2.0,
+   "y": 13.0,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_19",
+   "piece": "wood_wall_log_4x0.5",
+   "x": 3.0,
+   "y": 13.0,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_12",
+   "piece": "wood_wall_log_4x0.5",
+   "x": -3.0,
+   "y": 13.5,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_24",
+   "piece": "wood_wall_log_4x0.5",
+   "x": -1.0,
+   "y": 13.5,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_16",
+   "piece": "wood_wall_log_4x0.5",
+   "x": 0.0,
+   "y": 13.5,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_6",
+   "piece": "wood_wall_log",
+   "x": 2.0,
+   "y": 13.5,
+   "z": -2.0,
+   "yaw": 0.0,
+   "noSnap": true
+  },
+  {
+   "id": "wood_wall_log_4x0.5_20",
+   "piece": "wood_wall_log_4x0.5",
+   "x": 3.0,
+   "y": 13.5,
+   "z": 0.0,
+   "yaw": 90.0,
+   "noSnap": true
+  }
+ ]
+}

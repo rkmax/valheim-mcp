@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Unity-free tests of the plant_capacity / plant field-circle-square lattice
+         (src/ValheimMCP/SowLattice.cs) against simulated ground.
+         Run from the repo root: dotnet run -c Release (project tests/SowLatticeTests) -->
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <LangVersion>9.0</LangVersion>
+        <Nullable>disable</Nullable>
+        <RootNamespace>ValheimMCP.Tests</RootNamespace>
+    </PropertyGroup>
+    <ItemGroup>
+        <Compile Include="../../src/ValheimMCP/SowLattice.cs" Link="SowLattice.cs" />
+    </ItemGroup>
+</Project>
