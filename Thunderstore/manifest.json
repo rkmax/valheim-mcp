@@ -2,7 +2,7 @@
   "name": "ValheimMCP",
   "version_number": "0.2.2",
   "website_url": "https://github.com/rkmax/valheim-mcp",
-  "description": "Localhost HTTP/MCP endpoint for driving Valheim's console remotely and reading the output. Built for agent-driven (Claude Code) access to game state.",
+  "description": "Fork of myrcutio's ValheimMCP: lets an AI assistant see your game and play it with you (walk, plant, store, craft, build) through a local MCP endpoint.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2351"
   ]
